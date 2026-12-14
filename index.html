@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chuong&#39;s Robot Log</title>
+<style>
+:root{--bg:#f8f9fc;--surface:#ffffff;--surface2:#eef0f6;--text:#1b1e27;--muted:#5d6475;--faint:#8a90a0;--border:#e1e4ec;--accent:#2f5bd3;--accent-soft:#e6ecfb;--warm:#c4521a;--ph:#a86a00;}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#101217;--surface:#171a21;--surface2:#1f232c;--text:#e7e9ee;--muted:#a4aab8;--faint:#767c8b;--border:#2a2f3a;--accent:#7ea2ff;--accent-soft:#1c2438;--warm:#ff8a50;--ph:#e2b04d;}}
+:root[data-theme="dark"]{--bg:#101217;--surface:#171a21;--surface2:#1f232c;--text:#e7e9ee;--muted:#a4aab8;--faint:#767c8b;--border:#2a2f3a;--accent:#7ea2ff;--accent-soft:#1c2438;--warm:#ff8a50;--ph:#e2b04d;}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;overflow-x:hidden}
+body{background:var(--bg);color:var(--text);font:16px/1.65 "Charter","Iowan Old Style","Georgia",serif}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+.sans{font-family:ui-sans-serif,-apple-system,"Inter","Segoe UI",Roboto,sans-serif}
+code,pre{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:13.5px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+h2.sec{font:600 13px/1 ui-sans-serif,-apple-system,"Inter",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);margin:0 0 18px;padding-top:8px;border-top:1px solid var(--border);padding-top:22px}
+@keyframes blink{50%{opacity:0}}
+.ph{background:var(--surface2);border:1px dashed var(--ph);border-radius:4px;padding:0 5px;color:var(--ph);font:12.5px/1.6 ui-sans-serif,-apple-system,sans-serif;white-space:nowrap}
+</style>
+</head>
+<body>
+<header>
+<div style="max-width:760px;margin:0 auto;padding:22px 16px 0;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 20px;font-family:ui-monospace,'SF Mono',Menlo,monospace;">
+<a href="#top" style="font-weight:700;font-size:15px;color:var(--text);">~/chuong<span style="color:var(--warm);">.robot</span></a>
+<nav style="display:flex;flex-wrap:wrap;gap:16px;font-size:13.5px;">
+<a href="#about" style="color:var(--muted);">./about</a>
+<a href="#updates" style="color:var(--muted);">./updates</a>
+<a href="#projects" style="color:var(--muted);">./projects</a>
+<a href="#log" style="color:var(--muted);">./log</a>
+</nav>
+</div>
+<div id="about" style="max-width:760px;margin:0 auto;padding:36px 16px 34px;">
+<h1 style="font:800 clamp(34px,8vw,56px)/1.02 ui-monospace,'SF Mono',Menlo,monospace;margin:0 0 6px;letter-spacing:-.03em;"><span style="color:var(--warm);">&gt;</span> Chuong Dao<span style="color:var(--warm);animation:blink 1s steps(1) infinite;">_</span></h1>
+<div style="font:14px/1.5 ui-monospace,'SF Mono',Menlo,monospace;color:var(--muted);margin-bottom:22px;">// robot enthusiast · perpetual beginner · learning and building in public</div>
+<div style="background:#0d1117;color:#c9d1d9;border-radius:12px;border:1px solid #30363d;box-shadow:0 12px 32px rgba(0,0,0,.18);overflow:hidden;font:13.5px/1.7 ui-monospace,'SF Mono',Menlo,Consolas,monospace;">
+<div style="display:flex;align-items:center;gap:7px;padding:10px 14px;background:#161b22;border-bottom:1px solid #30363d;">
+<span style="width:11px;height:11px;border-radius:50%;background:#ff5f56;display:inline-block;"></span><span style="width:11px;height:11px;border-radius:50%;background:#ffbd2e;display:inline-block;"></span><span style="width:11px;height:11px;border-radius:50%;background:#27c93f;display:inline-block;"></span>
+<span style="margin-left:10px;color:#8b949e;font-size:12px;">chuong@robot-lab: ~</span>
+</div>
+<div style="padding:16px 18px 18px;overflow-x:auto;">
+<div><span style="color:#7ee787;">chuong@robot-lab</span><span style="color:#8b949e;">:~$</span> whoami</div>
+<div style="color:#e6edf3;padding-left:2ch;">robotics nerd, teaching myself Robot Learning &amp; LLM training from scratch.</div>
+<div style="margin-top:8px;"><span style="color:#7ee787;">chuong@robot-lab</span><span style="color:#8b949e;">:~$</span> cat mission.txt</div>
+<div style="color:#e6edf3;padding-left:2ch;">train robots to become humans' best friend.</div>
+<div style="margin-top:8px;"><span style="color:#7ee787;">chuong@robot-lab</span><span style="color:#8b949e;">:~$</span> ./ship_weekly_post.sh --no-excuses</div>
+<div style="padding-left:2ch;"><span style="color:#7ee787;">[ ok ]</span> streak: week 1 <span style="color:#ffa657;">▮</span><span style="color:#30363d;">▮▮▮▮▮▮▮▮▮▮▮▮</span></div>
+<div style="margin-top:8px;"><span style="color:#7ee787;">chuong@robot-lab</span><span style="color:#8b949e;">:~$</span> open --links</div>
+<div style="padding-left:2ch;"><a href="#" style="color:#d2a8ff;">[github]</a> <a href="https://linkedin.com/in/chuong-dao-71965a88" style="color:#d2a8ff;">[linkedin]</a> <a href="#" style="color:#d2a8ff;">[x]</a> <a href="#" style="color:#d2a8ff;">[cv]</a> <span style="color:#e3b341;"># TODO: add real links</span></div>
+<div style="margin-top:8px;"><span style="color:#7ee787;">chuong@robot-lab</span><span style="color:#8b949e;">:~$</span> <span style="background:#c9d1d9;display:inline-block;width:.6em;height:1.1em;vertical-align:-2px;animation:blink 1s steps(1) infinite;"></span></div>
+</div>
+</div>
+<pre style="margin:18px 0 0;background:transparent;border:0;padding:0;font:12px/1.25 ui-monospace,Menlo,monospace;color:var(--faint);overflow:hidden;">    [o_o]--.        beep boop.
+     /|_|\  \__[=]  this arm is learning.
+    _/   \_         so am I.</pre>
+</div>
+</header>
+
+<style>
+.upd{list-style:none;margin:0;padding:0}
+.upd li{display:grid;grid-template-columns:96px 1fr;gap:12px;padding:7px 0}
+.upd .d{font:700 14px/1.65 ui-sans-serif,-apple-system,"Inter",sans-serif;color:var(--text)}
+@media (max-width:520px){.upd li{grid-template-columns:1fr;gap:0}}
+</style>
+<section id="updates" class="wrap" style="padding-bottom:30px">
+<h2 class="sec">Updates</h2>
+<ul class="upd">
+<li><span class="d">soon&trade;</span><span>&#x1F9D1;&#x200D;&#x1F373; let me cook. robots are in training, results are still loading&hellip;</span></li>
+</ul>
+</section>
+
+<style>
+.proj{display:grid;grid-template-columns:200px minmax(0,1fr);gap:20px;padding:18px 0;border-bottom:1px solid var(--border)}
+.proj:last-child{border-bottom:0}
+.media{aspect-ratio:4/3;border-radius:10px;border:1px solid var(--border);background:repeating-linear-gradient(45deg,var(--surface2) 0 10px,var(--surface) 10px 20px);display:grid;place-items:center;text-align:center;font:12.5px/1.4 ui-sans-serif,-apple-system,sans-serif;color:var(--faint);position:relative}
+.media .play{width:38px;height:38px;border-radius:50%;background:var(--surface);border:1px solid var(--border);display:grid;place-items:center;margin:0 auto 6px;color:var(--accent);font-size:14px}
+.eyebrow{font:italic 13.5px/1.4 ui-sans-serif,-apple-system,sans-serif;color:var(--warm)}
+.proj h3{margin:3px 0 4px;font-size:19px;line-height:1.3}
+.proj p{margin:0 0 10px;font-size:15.5px;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.tag{font:12px/1 ui-sans-serif,-apple-system,sans-serif;background:var(--surface2);color:var(--muted);border-radius:5px;padding:5px 8px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;font:13.5px/1 ui-sans-serif,-apple-system,sans-serif}
+.pill{border:1px solid var(--border);background:var(--surface);border-radius:999px;padding:6px 12px;color:var(--accent)}
+.pill.off{color:var(--faint)}
+.status{font:600 11px/1 ui-monospace,Menlo,monospace;letter-spacing:.06em;text-transform:uppercase;padding:4px 7px;border-radius:5px;margin-left:8px;vertical-align:3px}
+.now{background:var(--warm);color:#fff}
+.next{background:var(--surface2);color:var(--muted)}
+@media (max-width:560px){.proj{grid-template-columns:1fr;gap:12px}}
+</style>
+<section id="projects" class="wrap" style="padding-bottom:30px">
+<h2 class="sec">Projects</h2>
+
+<div class="proj">
+<div class="media"><div><div class="play">&#x1F6A7;</div>under<br>construction</div></div>
+<div>
+<div class="eyebrow">Work in progress</div>
+<h3>Something's cooking in the lab<span class="status now">wip</span></h3>
+<p>&#x1F916; robots are training, servos are humming, a real project is on its way. check back soon&trade;.</p>
+</div>
+</div>
+</section>
+
+<style>
+.streak{display:grid;grid-template-columns:repeat(13,1fr);gap:5px;margin:4px 0 8px;max-width:420px}
+.wk{aspect-ratio:1;border-radius:4px;background:var(--surface2);border:1px solid var(--border)}
+.wk.on{background:var(--accent);border-color:var(--accent)}
+.wk.cur{background:transparent;border:2px dashed var(--accent)}
+.legend{font:12.5px/1.5 ui-sans-serif,-apple-system,sans-serif;color:var(--faint);margin-bottom:22px}
+.posts{list-style:none;margin:0;padding:0}
+.posts li{display:grid;grid-template-columns:56px 1fr;gap:12px;padding:10px 0;border-bottom:1px dashed var(--border)}
+.posts .n{font:600 13px/1.7 ui-monospace,Menlo,monospace;color:var(--faint)}
+.posts b{display:block;font-size:16.5px}
+.posts span.s{font-size:14.5px;color:var(--muted)}
+.draft .n{color:var(--warm)}
+</style>
+<section id="log" class="wrap" style="padding-bottom:30px">
+<h2 class="sec">Lab log</h2>
+<p style="margin:0;color:var(--muted);font-size:15.5px;">&#x1F4DD; first post is in the oven. nothing here yet&hellip;</p>
+</section>
+
+<style>
+.article{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:24px 22px}
+.article h3{margin:4px 0 2px;font-size:24px;line-height:1.25}
+.article .meta{font:13.5px/1.5 ui-sans-serif,-apple-system,sans-serif;color:var(--faint);margin-bottom:16px}
+.article p{margin:0 0 13px}
+</style>
+
+
+<style>
+details.setup{border:1px dashed var(--ph);border-radius:12px;padding:14px 18px;background:var(--surface);font-family:ui-sans-serif,-apple-system,"Inter",sans-serif;font-size:15px}
+details.setup summary{cursor:pointer;font-weight:600;color:var(--ph)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:14px 0}
+.step{background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:12px}
+.step b{display:block}
+.step span{font-size:13.5px;color:var(--muted)}
+pre{background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:12px;overflow-x:auto;white-space:pre;margin:8px 0 14px}
+.refs{padding-left:18px;font-size:14px;color:var(--muted)}
+</style>
+
+
+<style>
+footer{border-top:1px solid var(--border)}
+</style>
+<footer>
+<div class="wrap sans" style="padding:20px 16px 40px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:13.5px;color:var(--faint);">
+<span>© 2026 Chuong Dao</span>
+<a href="#top">⤒ Back to top</a>
+</div>
+</footer>
+</body>
+</html>
